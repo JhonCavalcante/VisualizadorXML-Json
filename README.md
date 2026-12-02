@@ -1,6 +1,6 @@
 # 🚀 JSON & XML Viewer - C\#
 
-\<p align="center">   \*\*Uma ferramenta desktop desenvolvida em C# para formatar, visualizar,exportar e analisar estruturas JSON e XML de forma prática e organizada.\*\* \</p>
+*Uma ferramenta desktop desenvolvida em C# para formatar, visualizar,exportar e analisar estruturas JSON e XML de forma prática e organizada.
 
 ---
 
