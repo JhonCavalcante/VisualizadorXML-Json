@@ -80,7 +80,7 @@ namespace XmlViewer
 
         private void MontarTela()
         {
-            this.Text = "Visualizador de XML e JSON - FINAL";
+            this.Text = "Visualizador de XML e JSON - Jhonatan Cavalcante";
             this.Width = 1250;
             this.Height = 760;
             this.StartPosition = FormStartPosition.CenterScreen;

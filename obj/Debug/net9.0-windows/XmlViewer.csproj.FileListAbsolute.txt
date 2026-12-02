@@ -26,3 +26,4 @@ C:\TESTES\xmlviewc#\XmlViewer_v2\obj\Debug\net9.0-windows\refint\XmlViewer.dll
 C:\TESTES\xmlviewc#\XmlViewer_v2\obj\Debug\net9.0-windows\XmlViewer.pdb
 C:\TESTES\xmlviewc#\XmlViewer_v2\obj\Debug\net9.0-windows\XmlViewer.genruntimeconfig.cache
 C:\TESTES\xmlviewc#\XmlViewer_v2\obj\Debug\net9.0-windows\ref\XmlViewer.dll
+C:\TESTES\xmlviewc#\XmlViewer_v2\obj\Debug\net9.0-windows\XmlViewer.sourcelink.json
