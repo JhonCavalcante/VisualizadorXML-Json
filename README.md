@@ -33,7 +33,7 @@ O projeto nasceu da necessidade de facilitar atividades do dia a dia envolvendo 
 
 - C#
 - Windows Forms
-- .NET
+- .NET /*net9.0-windows*/
 - JSON
 - XML
 
